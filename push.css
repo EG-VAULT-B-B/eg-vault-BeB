@@ -1,0 +1,26 @@
+/* 10E · invito ad attivare le notifiche (in tutti i moduli) */
+.pn { position: relative; z-index: 5; display: flex; align-items: center; gap: 10px; margin: 10px 12px 0; padding: 11px 12px; border-radius: 14px; background: #1b2140; color: #eef1ff; border: 1px solid #3a3f8f; font: 500 15px/1.35 system-ui, -apple-system, 'Segoe UI', sans-serif; box-shadow: 0 8px 24px rgba(0,0,0,.25); }
+.pn svg { flex: none; color: #9d8cff; }
+.pn-t { flex: 1; min-width: 0; }
+.pn-t b { display: block; font-size: 15px; }
+.pn-t span { color: #b8bfe6; font-size: 15px; }
+.pn button { flex: none; border: 0; border-radius: 10px; padding: 9px 12px; font: 700 15px system-ui, sans-serif; cursor: pointer; }
+.pn .pn-si { background: #6246e5; color: #fff; }
+.pn .pn-no { background: transparent; color: #b8bfe6; padding: 9px 6px; }
+
+.pn-b { position: relative; }
+.pn-b > i { position: absolute; right: 6px; top: 6px; width: 10px; height: 10px; border-radius: 50%; background: #ff9a3d; border: 2px solid var(--bg, #0b0f1a); }
+.pn-b > i.si { background: #2ecc8f; }
+.pn-sf { position: fixed; inset: 0; z-index: 90; background: rgba(4,7,16,.66); display: grid; place-items: end center; padding: 12px; }
+.pn-f { width: min(520px, 100%); max-height: 88vh; overflow: auto; box-sizing: border-box; padding: 16px; border-radius: 20px; background: #151b33; color: #eef1ff; border: 1px solid #3a3f8f; font: 500 15px/1.4 system-ui, -apple-system, 'Segoe UI', sans-serif; }
+.pn-h { display: flex; align-items: center; gap: 10px; margin-bottom: 8px; font-size: 18px; }
+.pn-h b { flex: 1; } .pn-h svg { color: #9d8cff; } .pn-h button { border: 0; padding: 8px; background: none; color: #b8bfe6; }
+.pn-p { display: flex; gap: 11px; padding: 10px 0; border-top: 1px solid #2a3157; }
+.pn-p > i { flex: none; width: 24px; height: 24px; border-radius: 50%; display: grid; place-items: center; font: 800 15px system-ui; background: #ff9a3d; color: #1b1206; }
+.pn-p.ok > i { background: #2ecc8f; color: #062317; }
+.pn-p b { display: block; } .pn-p span { color: #b8bfe6; font-size: 15px; }
+.pn-e, .pn-m { margin-top: 8px; padding: 10px 12px; border-radius: 12px; font-size: 15px; background: #4a1f2a; color: #ffd9df; }
+.pn-m { background: #17324a; color: #d6ecff; }
+.pn-az { display: flex; gap: 10px; margin-top: 12px; }
+.pn-az .pn-si { flex: 1; border: 0; border-radius: 13px; padding: 14px; font: 700 16px system-ui; background: #6246e5; color: #fff; }
+.pn-az .pn-si:disabled { opacity: .6; }
